@@ -1,0 +1,27 @@
+.container{
+    display: fiex;
+    text-align: center;
+    font-size: 70px;
+    font-weight:bolder;
+    
+}
+button{
+    font-size: 50px;
+    width: 250px;
+    height: 80px;
+    
+    border-radius: 17%;
+}
+ul li{
+list-style: none;
+}
+.btn{
+   
+    display: flex;
+    flex-direction: row;
+justify-content: center;
+}
+@media (min-width: 786px){
+  .buttons{
+    flex-direction: row;
+  }};
